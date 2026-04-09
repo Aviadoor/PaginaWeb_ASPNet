@@ -1,0 +1,70 @@
+﻿<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <a href="c:\users\upn_i\desktop\semana 3\miapp_videojuego\miapp_videojuego\controllers\homecontroller.cs">c:\users\upn_i\desktop\semana 3\miapp_videojuego\miapp_videojuego\controllers\homecontroller.cs</a>
+    <title>Galería de 4 Imágenes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: #f4f4f4;
+        }
+
+        .contenedor-galeria {
+            display: grid;
+            /* Crea 2 columnas de igual tamaño */
+            grid-template-columns: repeat(2, 1fr); 
+            gap: 15px;
+            max-width: 800px;
+            padding: 20px;
+        }
+
+        .tarjeta-imagen {
+            background: white;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .tarjeta-imagen img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 4px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Promociones</h1>
+
+    <div class="contenedor-galeria">
+        <div class="tarjeta-imagen">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxhtNtcO9tpHHWXvIi4Gpdq5S4-N5HqVA_5YqGxrmQ7cIOFMQfKQc-wGnIpBq46xr0k4mNyOJWobFdhCkgGbed6M8_gpYBvPC9KlkIZyuLlQ&s=10" alt="Descripción imagen 1">
+            <p>God of War</p><br />
+            <p>Precio: S/.99.99</p>
+        </div>
+
+        <div class="tarjeta-imagen">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMFJggculpNg30MtDcwDtZQ-ivrjpquCQkcPSDRDVqZQRYnBDnn4jxwRG3aGBw1ks9FV85QxdF3Ss1J5OBWkEm55G5iQW0UP87SVPcioK_&s=10" alt="Descripción imagen 2">
+            <p>Resident Evil</p><br />
+            <p>Precio: S/.210.90</p>
+        </div>
+
+        <div class="tarjeta-imagen">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQkd9q8vU4Usmn4TfXT8GMX-CahYc851BlCBe-teT_s2H028tjneyva-nulyR3ORatmuTLmkRS-9uQ8tJ1M9_F5fadp49ATbt3qQleKutF&s=10" alt="Descripción imagen 3">
+            <p>The Last of Us</p><br />
+            <p>Precio: S/.69.90</p>
+        </div>
+
+        <div class="tarjeta-imagen">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzNLV_FHSopjoijL26Pw1hGNGSn89QN19OWGrnxG3YOYqgsGgWLoWZ6urpO45wl6fLeaba2zNE9FGwlLv7MgTrdU4WtFMJ5E3tWuZ3ZUfo&s=10" alt="Descripción imagen 4">
+            <p>Day Z</p><br />
+            <p>Precio: S/.159.99</p>
+        </div>
+    </div>
+
+</body>

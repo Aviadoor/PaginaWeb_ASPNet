@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v7.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v7.0": {
+      "MiApp_Videojuego/1.0.0": {
+        "runtime": {
+          "MiApp_Videojuego.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MiApp_Videojuego/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
